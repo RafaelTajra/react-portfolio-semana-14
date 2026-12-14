@@ -46,7 +46,7 @@ A página Projetos chama `buscarRepositorios()` dentro de um `useEffect`. O serv
 https://api.github.com/users/RafaelTajra/repos?sort=updated&per_page=12
 ```
 
-São exibidos até seis repositórios próprios recentes, com estados de carregamento, erro e lista vazia. A consulta não exige token e está sujeita aos limites da API pública. O cleanup cancela a consulta quando a página é desmontada. A imagem da página inicial utiliza o avatar público do GitHub.
+São exibidos até seis repositórios próprios recentes, com estados de carregamento, erro e lista vazia. A consulta não exige token e está sujeita aos limites da API pública. O cleanup cancela a consulta quando a página é desmontada. A página inicial utiliza uma foto local em `public/foto.webp`. A página Sobre resume minha formação, experiência profissional e acadêmica e reconhecimentos com base no meu perfil do LinkedIn.
 
 ## Parte 3 - Context API e tema
 
@@ -71,7 +71,7 @@ npm install
 npm run dev
 ```
 
-Abra o endereço exibido pelo Vite, normalmente `http://localhost:5173`. A página Projetos e o avatar precisam de internet.
+Abra o endereço exibido pelo Vite, normalmente `http://localhost:5173`. A página Projetos precisa de internet. A foto é local.
 
 ```bash
 npm test
@@ -88,9 +88,13 @@ O primeiro comando testa a função de API com respostas simuladas. O segundo ge
 4. Recarregue a página e confira se o tema foi preservado.
 5. Mostre `App.jsx`, `Layout.jsx`, `api.js` e `ThemeContext.jsx` no editor.
 
+## Deploy no Vercel
+
+Importe este repositório no Vercel, selecione o preset Vite e utilize `npm run build` com saída em `dist`. Não são necessárias variáveis de ambiente. O arquivo `vercel.json` encaminha as rotas do React Router ao index.html, permitindo acessar e recarregar /sobre e /projetos diretamente.
+
 ## Próxima etapa
 
-Revisar o conteúdo do portfólio, testar a interface no navegador e preparar a publicação final.
+Conferir o funcionamento da interface e da API no navegador após o deploy.
 
 ## Autor
 
